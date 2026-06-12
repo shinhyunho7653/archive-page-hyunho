@@ -1,0 +1,9 @@
+# gitignore - 무시할 파일 목록을 적어두는 파일이다
+# github를 이용해서 사이트 배포 (Deploy)
+# github pages - github에서 무료로 제공하는 무료 웹사이트 서비스
+
+.env
+
+HTML/
+CSS/
+JS/
